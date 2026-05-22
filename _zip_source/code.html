@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tambang dan Lautan - Eksplorasi Tumpang Pitu Lanskap Baru</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#eab308', // Gold/Sand accent
+            secondary: '#fbbf24',
+            background: '#0c0f10',
+            surface: '#111415',
+            'surface-container': '#191c1d',
+            'on-surface': '#e2e8f0',
+            'on-surface-variant': '#94a3b8',
+            outline: '#373a3b',
+          },
+          fontFamily: {
+            sans: ['Sora', 'sans-serif'],
+            headline: ['Sora', 'sans-serif'],
+          },
+          spacing: {
+            'margin-desktop': '5%',
+            'section-gap': '80px',
+          },
+          maxWidth: {
+            'container-max': '1440px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    body {
+      background-color: #0c0f10;
+      color: #e2e8f0;
+      font-family: 'Sora', sans-serif;
+    }
+    .text-label-caps {
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+    .font-headline-md {
+      font-size: 2.25rem;
+      line-height: 2.5rem;
+      font-weight: 700;
+    }
+  </style>
+<style data-purpose="decorations">
+    .gradient-overlay {
+      background: linear-gradient(to bottom, rgba(12, 15, 16, 0.4) 0%, rgba(12, 15, 16, 0.8) 100%);
+    }
+    .hero-mask {
+      mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+    }
+    .border-gold {
+      border-color: #eab308;
+    }
+    .text-gold {
+      color: #eab308;
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head>
+<body class="antialiased overflow-x-hidden">
+<!-- BEGIN: TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-[5%] py-6 max-w-container-max mx-auto bg-gradient-to-b from-background/80 to-transparent backdrop-blur-sm" data-purpose="main-navigation">
+<div class="font-bold text-2xl tracking-tight text-on-surface">
+      Tambang &amp; <span class="text-primary">Lautan</span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface/70 hover:text-primary transition-colors duration-300 text-sm font-semibold uppercase tracking-wider" href="#">Ekspedisi</a>
+<a class="text-primary border-b-2 border-primary pb-1 text-sm font-semibold uppercase tracking-wider" href="#">Materi</a>
+<a class="text-on-surface/70 hover:text-primary transition-colors duration-300 text-sm font-semibold uppercase tracking-wider" href="#">Peta Interaktif</a>
+<a class="text-on-surface/70 hover:text-primary transition-colors duration-300 text-sm font-semibold uppercase tracking-wider" href="#">Tentang</a>
+</div>
+<button class="bg-primary text-background px-6 py-2 rounded-sm font-bold text-sm uppercase tracking-tighter hover:bg-secondary active:scale-95 transition-all">
+      Mulai Jelajah
+    </button>
+</nav>
+<!-- END: TopNavBar -->
+<!-- BEGIN: HeroSection -->
+<section class="relative h-screen min-h-[700px] w-full flex items-end justify-start overflow-hidden" id="hero">
+<!-- Main Illustration Background -->
+<div class="absolute inset-0 z-0 hero-mask">
+<img alt="Lanskap Tumpang Pitu" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWDs3l_-s3mq0TKUpvAWVpgdfI9t_aX_xhTfsWEIzvHq8MyDi6zlsfiQ1BBD9fM7069RWln2eLfFSbO5MUDdgOC_WQ_hFR5WTFoDd-YWt0tcBcPH0Px-AUzlf7hl0p_3fQkP4CJPU35G3rm5AZ5FglQLZMCL7SeRu8Mjz4Rm_ArFtspwvKRZLbpvSshNpgl0KIXBgJl2oCfASGS3fXT-VoWyzJIqfRiiNLUwelj-wW2kWzACZMNX1PMusJAmxw5p0Bu4oymAzVAdE"/>
+<div class="absolute inset-0 gradient-overlay"></div>
+<div class="absolute top-[40%] left-[15%] flex flex-col items-center group cursor-pointer z-20">
+<div class="flex items-center gap-2 bg-background/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-primary/30 shadow-lg group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">location_on</span>
+<span class="text-on-surface font-bold text-[12px] tracking-wide whitespace-nowrap">Gunung Tumpang Pitu</span>
+</div>
+<div class="w-0.5 h-8 bg-gradient-to-b from-primary to-transparent mt-1 opacity-60 group-hover:opacity-100 transition-opacity"></div>
+</div><div class="absolute top-[48%] left-[55%] flex flex-col items-center group cursor-pointer z-20">
+<div class="flex items-center gap-2 bg-background/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-primary/30 shadow-lg group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">location_on</span>
+<span class="text-on-surface font-bold text-[12px] tracking-wide whitespace-nowrap">Pemukiman Warga</span>
+</div>
+<div class="w-0.5 h-8 bg-gradient-to-b from-primary to-transparent mt-1 opacity-60 group-hover:opacity-100 transition-opacity"></div>
+</div><div class="absolute top-[42%] right-[18%] flex flex-col items-center group cursor-pointer z-20">
+<div class="flex items-center gap-2 bg-background/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-primary/30 shadow-lg group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">location_on</span>
+<span class="text-on-surface font-bold text-[12px] tracking-wide whitespace-nowrap">Pulau Merah</span>
+</div>
+<div class="w-0.5 h-8 bg-gradient-to-b from-primary to-transparent mt-1 opacity-60 group-hover:opacity-100 transition-opacity"></div>
+</div></div>
+<div class="relative z-10 px-[5%] pb-24 max-w-4xl">
+<div class="flex items-center gap-2 mb-4">
+<span class="h-[1px] w-12 bg-primary"></span>
+<span class="text-primary text-label-caps">Studi Lapangan &amp; Cerita</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+        Menjelajahi <span class="text-primary">Tumpang Pitu</span><br/>
+        Lanskap Baru
+      </h1>
+<p class="text-lg md:text-xl text-on-surface/80 max-w-2xl leading-relaxed">
+        Eksplorasi sinergi operasional pertambangan emas modern dan integrasi komunitas lokal yang berkelanjutan di jantung Tumpang Pitu, Banyuwangi.
+      </p>
+<div class="mt-10 flex gap-4">
+<div class="flex items-center gap-3 bg-white/10 backdrop-blur-md p-3 pr-6 rounded-full border border-white/20">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-background">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="text-sm font-semibold">Tonton Dokumenter</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: ContentModules -->
+<section class="py-section-gap px-[5%] bg-background">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-20">
+<span class="text-primary text-label-caps block mb-2">Modul Pembelajaran</span>
+<h2 class="text-4xl font-bold">Eksplorasi Mendalam</h2>
+</div>
+<!-- Module 1: Mineralisasi -->
+<div class="flex flex-col lg:flex-row items-center gap-12 mb-32" data-purpose="module-item">
+<div class="w-full lg:w-1/2 group overflow-hidden rounded-lg">
+<img alt="Batuan Mineral" class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDGsOng_JB-bqxkIOpF8dw8Skc0y_ethCznlKSIs6vUoNpbrLUrFFHbYukkctFDun2OkMSegfsHZ3v9d4AO3dURA-vf6RlwB6z1n8z-Z36N2-nysFg3p6KqCMgU6Tkk4-nYi3YylA45CoFycWJBPLNTsetkcQbKFqFdMo9nmQeg7ammucloISuCxSPJtz5_UUabG79Rkr0QVU93ap_8X0a6h7LPr6goqojmS0ytUbCVyfrtQPnV_66Qcbc70UQfKBOc-h7gg-AKGQ"/>
+</div>
+<div class="w-full lg:w-1/2">
+<div class="flex items-baseline gap-4 mb-4">
+<span class="text-6xl font-black text-on-surface/10">01</span>
+<div class="p-2 bg-primary/10 rounded">
+<svg class="h-8 w-8 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+</div>
+<h3 class="text-3xl font-bold mb-4">Proses Mineralisasi Batuan</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+            Memahami transformasi kimiawi jutaan tahun yang mengubah deposit mineral menjadi formasi batuan merah ikonik. Melalui modul ini, kita akan meneliti komposisi kimia yang mendasari struktur tanah di Banyuwangi selatan.
+          </p>
+<button class="border border-primary text-primary px-8 py-3 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-background transition-colors">
+            Lihat Detail
+          </button>
+</div>
+</div>
+<!-- Module 2: Ekosistem -->
+<div class="flex flex-col lg:flex-row-reverse items-center gap-12 mb-32" data-purpose="module-item">
+<div class="w-full lg:w-1/2 group overflow-hidden rounded-lg">
+<img alt="Terumbu Karang" class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA3vzilhTR1rglvdKmtkdxoepgjth0IZI96UNy1Mo27kMEoznjG84qJif_mNuudfbcU5zEgUuT0ts0CCB0usXq-zjIlAlPEZ5zC5e_XXCn0FhSIbsyUxc21xRPnaYZj8Qp1o3E9bGBXL_ViYo_RDOK8A3EdtLxKvOBAISdio7XDFBUiIE6Tl7m2BHnqSIhmHZMFfnzN4R92lkryfjMGW9-atbdPgV-QmKm_0F7CUoFcsNIV5hkmX9islGowCyB2uIOw8jAFiKN9NQ"/>
+</div>
+<div class="w-full lg:w-1/2">
+<div class="flex items-baseline gap-4 mb-4">
+<span class="text-6xl font-black text-on-surface/10">02</span>
+<div class="p-2 bg-primary/10 rounded">
+<svg class="h-8 w-8 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+</div>
+<h3 class="text-3xl font-bold mb-4">Ekosistem Pesisir &amp; Arus</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+            Dinamika arus Samudra Hindia memainkan peran vital dalam menjaga sirkulasi nutrien bagi terumbu karang di sekitar Pulau Merah. Pelajari bagaimana sistem ini menyokong ribuan spesies laut yang unik.
+          </p>
+<button class="border border-primary text-primary px-8 py-3 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-background transition-colors">
+            Lihat Detail
+          </button>
+</div>
+</div>
+<!-- Module 3: Arsip -->
+<div class="flex flex-col lg:flex-row items-center gap-12" data-purpose="module-item">
+<div class="w-full lg:w-1/2 group overflow-hidden rounded-lg">
+<img alt="Arsip Riset" class="w-full aspect-[4/3] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPKEhpnOh7O9-7dXeJQxeqXSqD1BAOswlwAGuY8GfBofc2viZYI3EsadyrZNgfDYN2uoDthPgY6a6j3w5RqRfzsV9F43eTORcV-ptC3CCbyAI8cMT6Lr_mPHZ5_bkeJUGtVmbiQYthIBg209Znp47IauASotkzpYTE-70yNCyh4osmocriOOYnTcMutEpxxEGhjOpV3GHbvCRN9fPNBSOiObi_pIYRj4bcZlj-IPhyWq9Y_0o79j1hovcdpaQn8z3kKQh2t-dIneI"/>
+</div>
+<div class="w-full lg:w-1/2">
+<div class="flex items-baseline gap-4 mb-4">
+<span class="text-6xl font-black text-on-surface/10">03</span>
+<div class="p-2 bg-primary/10 rounded">
+<svg class="h-8 w-8 text-primary" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+</svg>
+</div>
+</div>
+<h3 class="text-3xl font-bold mb-4">Arsip Riset &amp; Geohistoris</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+            Menelusuri catatan sejarah penjelajahan dan riset geologi di Pulau Merah sejak dekade awal penelitian. Temukan bagaimana pemahaman kita tentang wilayah ini telah berevolusi seiring kemajuan teknologi.
+          </p>
+<button class="border border-primary text-primary px-8 py-3 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-background transition-colors">
+            Lihat Detail
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- END: ContentModules -->
+<!-- BEGIN: InteractiveSection -->
+<section class="py-section-gap bg-surface-container overflow-hidden relative">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<path d="M0 20 Q 25 15, 50 20 T 100 20" fill="transparent" stroke="white"></path>
+<path d="M0 40 Q 25 35, 50 40 T 100 40" fill="transparent" stroke="white"></path>
+<path d="M0 60 Q 25 55, 50 60 T 100 60" fill="transparent" stroke="white"></path>
+<path d="M0 80 Q 25 75, 50 80 T 100 80" fill="transparent" stroke="white"></path>
+</svg>
+</div>
+<div class="max-w-container-max mx-auto px-[5%] text-center relative z-10">
+<h2 class="text-4xl font-bold mb-4">Lanjutkan Eksplorasi</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto mb-12">
+        Eksplorasi sinergi operasional pertambangan emas modern dan integrasi komunitas lokal yang berkelanjutan di jantung Tumpang Pitu.
+      </p>
+<div class="inline-block p-10 bg-surface rounded-sm border border-outline shadow-2xl">
+<div class="w-48 h-48 bg-white p-4 mx-auto mb-4">
+<!-- Representational QR for learning -->
+<div class="w-full h-full bg-[#0e315a] relative flex items-center justify-center">
+<div class="grid grid-cols-3 grid-rows-3 gap-1 w-3/4 h-3/4 bg-white p-1">
+<div class="bg-[#0e315a]"></div>
+<div class="bg-white"></div>
+<div class="bg-[#0e315a]"></div>
+<div class="bg-white"></div>
+<div class="bg-[#0e315a]"></div>
+<div class="bg-white"></div>
+<div class="bg-[#0e315a]"></div>
+<div class="bg-white"></div>
+<div class="bg-[#0e315a]"></div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-12 h-12 bg-[#0e315a] border-4 border-white"></div>
+</div>
+</div>
+</div>
+<span class="text-label-caps text-on-surface/60">Scan untuk Materi Lanjutan</span>
+</div>
+</div>
+</section>
+<!-- END: InteractiveSection -->
+<!-- BEGIN: Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline/20 py-16 px-[5%]" data-purpose="main-footer">
+<div class="max-w-container-max mx-auto flex flex-col items-center text-center">
+<div class="font-bold text-2xl text-primary mb-8">
+        Tambang &amp; Lautan
+      </div>
+<nav class="flex flex-wrap justify-center gap-x-12 gap-y-4 mb-12">
+<a class="text-on-surface-variant hover:text-primary transition-all text-sm font-semibold focus:ring-2 ring-primary/50 outline-none rounded" href="#">Kebijakan Privasi</a>
+<a class="text-on-surface-variant hover:text-primary transition-all text-sm font-semibold focus:ring-2 ring-primary/50 outline-none rounded" href="#">Syarat &amp; Ketentuan</a>
+<a class="text-on-surface-variant hover:text-primary transition-all text-sm font-semibold focus:ring-2 ring-primary/50 outline-none rounded" href="#">Kontak Kami</a>
+<a class="text-on-surface-variant hover:text-primary transition-all text-sm font-semibold focus:ring-2 ring-primary/50 outline-none rounded" href="#">Arsip Riset</a>
+</nav>
+<p class="text-on-surface-variant/60 text-sm max-w-md leading-loose">
+        © 2024 Tambang dan Lautan. Menjelajahi Kedalaman Tanah dan Samudera untuk Edukasi Berkelanjutan.
+      </p>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>
