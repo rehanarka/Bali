@@ -3,6 +3,8 @@
 @theme {
   --animate-pop-tuing: pop-tuing 480ms cubic-bezier(.2, 1.55, .35, 1) both;
   --animate-marker-float: marker-float 1.8s ease-in-out infinite;
+  --animate-fish-swim: fish-swim 16s linear infinite;
+  --animate-fish-swim-slow: fish-swim 24s linear infinite;
 
   @keyframes pop-tuing {
     0% {
@@ -28,6 +30,30 @@
 
     50% {
       transform: translateY(-8px);
+    }
+  }
+
+  @keyframes fish-swim {
+    0% {
+      opacity: 0;
+      transform: translateX(-14vw) translateY(0) scale(.82);
+    }
+
+    10% {
+      opacity: .75;
+    }
+
+    50% {
+      transform: translateX(48vw) translateY(-18px) scale(1);
+    }
+
+    90% {
+      opacity: .75;
+    }
+
+    100% {
+      opacity: 0;
+      transform: translateX(112vw) translateY(10px) scale(.9);
     }
   }
 }

@@ -127,7 +127,7 @@ Pernyataan interaktif: Air yang terlihat jernih pasti aman. Penjelasan: Air yang
 const navItems = [
   { id: 'hero', label: 'Ekspedisi' },
   { id: 'materi', label: 'Materi' },
-  { id: 'peta', label: 'Peta Interaktif' },
+  { id: 'peta', label: 'Game Quiz' },
   { id: 'tentang', label: 'Tentang' },
 ]
 
@@ -315,11 +315,27 @@ function App() {
       </section>
 
       <section
-        className="bg-[radial-gradient(circle_at_84%_18%,rgba(232,190,96,0.18),transparent_28%),linear-gradient(180deg,#0e315a,#123d6f)] px-5 pt-20 sm:px-[5vw] lg:px-[72px] lg:pt-28"
+        className="relative overflow-hidden bg-[radial-gradient(circle_at_84%_18%,rgba(232,190,96,0.18),transparent_28%),radial-gradient(circle_at_12%_42%,rgba(228,138,70,0.14),transparent_24%),linear-gradient(180deg,#0e315a,#123d6f)] px-5 pt-20 sm:px-[5vw] lg:px-[72px] lg:pt-28"
         id="materi"
       >
+        <div className="pointer-events-none absolute inset-0 overflow-hidden opacity-70" aria-hidden="true">
+          <div className="absolute left-0 top-[14%] flex animate-fish-swim items-center gap-1 text-[#e8be60]/65">
+            <span className="h-0 w-0 border-y-[7px] border-r-[13px] border-y-transparent border-r-current" />
+            <span className="h-2.5 w-5 rounded-full bg-current" />
+          </div>
+          <div className="absolute left-0 top-[42%] flex animate-fish-swim-slow items-center gap-1 text-[#e48a46]/55 [animation-delay:-8s]">
+            <span className="h-0 w-0 border-y-[5px] border-r-[10px] border-y-transparent border-r-current" />
+            <span className="h-2 w-4 rounded-full bg-current" />
+          </div>
+          <div className="absolute left-0 top-[72%] flex animate-fish-swim items-center gap-1 text-white/35 [animation-delay:-4s]">
+            <span className="h-0 w-0 border-y-[6px] border-r-[11px] border-y-transparent border-r-current" />
+            <span className="h-2 w-4 rounded-full bg-current" />
+          </div>
+          <div className="absolute inset-x-[-10%] top-24 h-40 rounded-[50%] border-t border-[#e8be60]/10" />
+          <div className="absolute inset-x-[-15%] bottom-28 h-52 rounded-[50%] border-t border-[#e8be60]/10" />
+        </div>
         <motion.div
-          className="mx-auto mb-16 text-center lg:mb-20"
+          className="relative z-10 mx-auto mb-16 text-center lg:mb-20"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.5 }}
@@ -331,10 +347,10 @@ function App() {
           </h2>
         </motion.div>
 
-        <div className="mx-auto grid w-full max-w-[1280px] gap-20 lg:gap-32">
+        <div className="relative z-10 mx-auto mb-8 grid w-full max-w-[1280px] gap-20 lg:gap-32">
           {modules.map((item) => (
               <motion.article
-                className={`grid items-center gap-10 rounded-xl border border-[#e8be60]/15 bg-[#0e315a]/35 p-4 shadow-[0_24px_70px_rgba(0,0,0,0.22)] backdrop-blur-sm md:p-6 lg:grid-cols-[minmax(0,1.02fr)_minmax(320px,0.98fr)] lg:gap-16 ${
+                className={`relative grid items-center gap-10 overflow-hidden rounded-2xl border border-[#e8be60]/20 bg-[linear-gradient(135deg,rgba(18,61,111,0.82),rgba(14,49,90,0.48))] p-4 shadow-[0_30px_90px_rgba(0,0,0,0.24),inset_0_1px_0_rgba(232,190,96,0.16)] backdrop-blur-md before:absolute before:inset-x-8 before:top-0 before:h-px before:bg-linear-to-r before:from-transparent before:via-[#e8be60]/70 before:to-transparent md:p-6 lg:grid-cols-[minmax(0,1.02fr)_minmax(320px,0.98fr)] lg:gap-16 ${
                   item.reverse ? 'lg:grid-cols-[minmax(320px,0.98fr)_minmax(0,1.02fr)]' : ''
                 }`}
                 initial="hidden"
@@ -343,7 +359,7 @@ function App() {
                 variants={reveal}
               >
                 <motion.div
-                  className={`overflow-hidden rounded-lg border border-[#e8be60]/15 bg-[#123d6f] shadow-[0_28px_70px_rgba(0,0,0,0.28)] ${
+                  className={`relative overflow-hidden rounded-xl border border-[#e8be60]/20 bg-[#123d6f] shadow-[0_28px_70px_rgba(0,0,0,0.28)] after:absolute after:inset-0 after:bg-linear-to-t after:from-[#0e315a]/35 after:to-transparent ${
                     item.reverse ? 'lg:order-2' : ''
                   }`}
                   whileHover={{ scale: 1.015 }}
@@ -356,6 +372,9 @@ function App() {
                   />
                 </motion.div>
                 <div className={item.reverse ? 'lg:order-1' : ''}>
+                  <span className="mb-3 inline-flex rounded-full border border-[#e8be60]/20 bg-[#e8be60]/10 px-3 py-1 font-['Space_Grotesk'] text-[0.68rem] font-bold uppercase tracking-[0.12em] text-[#e8be60]">
+                    Modul Lingkungan
+                  </span>
                   <h3 className="mb-3.5 text-[clamp(1.55rem,3vw,2.35rem)] leading-tight font-bold text-white">
                     {item.title}
                   </h3>
@@ -432,7 +451,7 @@ function App() {
         )}
       </AnimatePresence>
       <section
-        className="relative grid min-h-[560px] place-items-center overflow-hidden bg-[#123d6f] px-5 py-24"
+        className="relative grid min-h-[620px] place-items-center overflow-hidden bg-[radial-gradient(circle_at_18%_18%,rgba(232,190,96,0.16),transparent_26%),linear-gradient(180deg,#123d6f,#0e315a)] px-5 py-24"
         id="peta"
       >
         <div className="absolute inset-0 opacity-25" aria-hidden="true">
@@ -445,49 +464,62 @@ function App() {
           ))}
         </div>
 
-        <motion.div
-          className="relative z-10 max-w-[760px] text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.45 }}
-          variants={reveal}
-        >
-          <span className={eyebrow}>Peta Interaktif</span>
-          <h2 className="mt-3 text-[clamp(2rem,4vw,3.2rem)] leading-none font-bold text-white">
-            Lanjutkan Eksplorasi
-          </h2>
-          <p className="mx-auto mt-5 mb-11 font-['Source_Serif_4'] text-lg leading-relaxed text-[#c3c6d0]">
-            Gunakan titik observasi, modul lapangan, dan materi lanjutan untuk membaca hubungan
-            antara tambang, pesisir, dan komunitas lokal.
-          </p>
-        </motion.div>
+        <div className="relative z-10 grid w-full max-w-[1120px] items-center gap-10 lg:grid-cols-[1fr_420px] lg:gap-16">
+          <motion.div
+            className="text-center lg:text-left"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.45 }}
+            variants={reveal}
+          >
+            <span className={eyebrow}>Game Edukasi</span>
+            <h2 className="mt-3 text-[clamp(2rem,4vw,3.6rem)] leading-none font-bold text-white">
+              Quiz TALUNA: Jaga Laut
+            </h2>
+            <p className="mt-5 max-w-2xl font-['Source_Serif_4'] text-lg leading-relaxed text-[#c3c6d0] lg:text-xl">
+              Uji pemahamanmu tentang hubungan pertambangan, pencemaran air laut, dan upaya menjaga
+              ekosistem pesisir Banyuwangi melalui game quiz interaktif.
+            </p>
+            <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row lg:items-center">
+              <motion.a
+                className="inline-flex rounded bg-[#e8be60] px-6 py-3 font-['Space_Grotesk'] text-sm font-bold uppercase tracking-[0.06em] text-[#0e315a] shadow-[0_16px_42px_rgba(232,190,96,0.22)]"
+                href="https://gabriellarg.my.canva.site/game-quiz-edukasi-taluna-jaga-laut"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ y: -3, boxShadow: '0 0 30px rgba(232,190,96,0.35)' }}
+                whileTap={{ scale: 0.96 }}
+              >
+                Klik di sini
+              </motion.a>
+              <span className="font-['Space_Grotesk'] text-xs font-semibold uppercase tracking-[0.1em] text-white/55">
+                atau scan QR
+              </span>
+            </div>
+          </motion.div>
 
-        <motion.div
-          className="relative z-10 grid justify-items-center gap-4 rounded border border-[#e8be60]/25 bg-[#123d6f]/85 p-6 shadow-[0_30px_90px_rgba(0,0,0,0.3),0_0_34px_rgba(228,138,70,0.18)] backdrop-blur-xl sm:p-8"
-          aria-label="QR materi lanjutan"
-          initial={{ opacity: 0, scale: 0.86 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true, amount: 0.35 }}
-          transition={{ type: 'spring', stiffness: 360, damping: 18 }}
-        >
-          <div className="grid size-40 grid-cols-7 gap-1.5 border-[12px] border-white bg-white p-4 outline-2 outline-[#e48a46] sm:size-48">
-            {Array.from({ length: 49 }, (_, index) => (
-              <i
-                key={index}
-                className={
-                  index % 2 === 0 || [8, 16, 32, 40].includes(index)
-                    ? 'bg-[#0e315a]'
-                    : 'bg-white'
-                }
-              />
-            ))}
-          </div>
-          <span className="font-['Space_Grotesk'] text-xs font-bold uppercase tracking-[0.08em] text-[#e1e3e4]/70">
-            Scan untuk Materi Lanjutan
-          </span>
-        </motion.div>
+          <motion.a
+            className="relative z-10 grid justify-items-center gap-4 rounded-xl border border-[#e8be60]/25 bg-[#123d6f]/85 p-5 shadow-[0_30px_90px_rgba(0,0,0,0.3),0_0_34px_rgba(228,138,70,0.18)] backdrop-blur-xl sm:p-7"
+            href="https://gabriellarg.my.canva.site/game-quiz-edukasi-taluna-jaga-laut"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Buka game quiz edukasi TALUNA"
+            initial={{ opacity: 0, scale: 0.86, y: 26 }}
+            whileInView={{ opacity: 1, scale: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.35 }}
+            transition={{ type: 'spring', stiffness: 360, damping: 18 }}
+            whileHover={{ y: -6 }}
+          >
+            <img
+              className="aspect-square w-full max-w-[330px] rounded-lg bg-white object-contain p-3"
+              src="/taluna-game-qr.png"
+              alt="QR code game quiz edukasi TALUNA"
+            />
+            <span className="font-['Space_Grotesk'] text-xs font-bold uppercase tracking-[0.08em] text-[#e1e3e4]/75">
+              Scan atau klik untuk bermain
+            </span>
+          </motion.a>
+        </div>
       </section>
-
       <footer
         className="grid justify-items-center gap-7 border-t border-[#e8be60]/10 bg-[#0e315a] px-5 py-16 text-center"
         id="tentang"
