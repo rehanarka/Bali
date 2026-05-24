@@ -5,6 +5,8 @@
   --animate-marker-float: marker-float 1.8s ease-in-out infinite;
   --animate-fish-swim: fish-swim 16s linear infinite;
   --animate-fish-swim-slow: fish-swim 24s linear infinite;
+  --animate-depth-scan: depth-scan 4.8s ease-in-out infinite;
+  --animate-current-drift: current-drift 8s ease-in-out infinite;
 
   @keyframes pop-tuing {
     0% {
@@ -56,4 +58,33 @@
       transform: translateX(112vw) translateY(10px) scale(.9);
     }
   }
+
+  @keyframes depth-scan {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -20vh);
+    }
+
+    18%, 72% {
+      opacity: .85;
+    }
+
+    100% {
+      opacity: 0;
+      transform: translate(-50%, 92vh);
+    }
+  }
+
+  @keyframes current-drift {
+    0%, 100% {
+      opacity: .22;
+      transform: translate3d(0, 0, 0) scale(.92);
+    }
+
+    50% {
+      opacity: .5;
+      transform: translate3d(18px, -22px, 0) scale(1.08);
+    }
+  }
+
 }
