@@ -420,7 +420,7 @@ function App() {
             exit={{ opacity: 0 }}
           >
             <motion.aside
-              className={`relative w-[min(980px,100%)] max-h-[88svh] overflow-hidden rounded-xl bg-[#082b4d]/96 shadow-[0_34px_100px_rgba(0,0,0,0.62),0_0_44px_rgba(57,198,168,0.14)] ${glassPanel}`}
+              className={`relative w-[min(980px,100%)] max-h-[88svh] overflow-y-auto overflow-x-hidden rounded-xl bg-[#082b4d]/96 shadow-[0_34px_100px_rgba(0,0,0,0.62),0_0_44px_rgba(57,198,168,0.14)] [scrollbar-color:#e8be60_rgba(8,43,77,0.85)] [scrollbar-width:thin] lg:overflow-hidden [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-[#082b4d]/80 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#e8be60] ${glassPanel}`}
               onClick={(event) => event.stopPropagation()}
               initial={{ opacity: 0, y: 34, scale: 0.86 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -443,7 +443,7 @@ function App() {
                     </h2>
                   </div>
                 </div>
-                <div className="relative max-h-[88svh] overflow-y-auto p-6 [scrollbar-color:#e8be60_rgba(8,43,77,0.85)] [scrollbar-width:thin] sm:p-8 [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-[#082b4d]/80 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#e8be60]">
+                <div className="relative p-6 sm:p-8 lg:max-h-[88svh] lg:overflow-y-auto lg:[scrollbar-color:#e8be60_rgba(8,43,77,0.85)] lg:[scrollbar-width:thin] lg:[&::-webkit-scrollbar]:w-2 lg:[&::-webkit-scrollbar-track]:bg-[#082b4d]/80 lg:[&::-webkit-scrollbar-thumb]:rounded-full lg:[&::-webkit-scrollbar-thumb]:bg-[#e8be60]">
                   <div className="mb-5 flex justify-end">
                     <button
                       className="grid size-8 shrink-0 place-items-center rounded-full border border-[#e8be60]/25 bg-white/5 text-sm leading-none text-white/70 transition hover:border-[#e8be60] hover:text-[#e8be60]"
@@ -577,7 +577,6 @@ function App() {
 }
 
 export default App
-
 
 
 
