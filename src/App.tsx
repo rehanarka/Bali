@@ -665,30 +665,6 @@ function App() {
           </motion.a>
         </div>
       </section>
-      <footer
-        className="grid justify-items-center gap-7 border-t border-[#e8be60]/10 bg-[#0e315a] px-5 py-16 text-center"
-        id="tentang"
-      >
-        <strong className="text-3xl text-[#e8be60]">TALUNA</strong>
-        <div className="flex flex-wrap justify-center gap-x-11 gap-y-4">
-          <a className="text-sm text-[#c3c6d0] no-underline hover:text-[#e8be60]" href="#hero">
-            Kebijakan Privasi
-          </a>
-          <a className="text-sm text-[#c3c6d0] no-underline hover:text-[#e8be60]" href="#materi">
-            Syarat & Ketentuan
-          </a>
-          <a className="text-sm text-[#c3c6d0] no-underline hover:text-[#e8be60]" href="#peta">
-            Kontak Kami
-          </a>
-          <a className="text-sm text-[#c3c6d0] no-underline hover:text-[#e8be60]" href="#materi">
-            Arsip Riset
-          </a>
-        </div>
-        <p className="m-0 max-w-[520px] text-sm leading-relaxed text-[#c3c6d0]/55">
-          &copy; 2024 Tambang dan Lautan. Menjelajahi kedalaman tanah dan samudera untuk edukasi
-          berkelanjutan.
-        </p>
-      </footer>
     </main>
   )
 }
