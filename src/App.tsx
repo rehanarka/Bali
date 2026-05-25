@@ -15,6 +15,17 @@ type Module = {
   text: string
   detail: string
   image: string
+  scienceFacts?: {
+    symbol: string
+    title: string
+    category: string
+    text: string
+  }[]
+  detailCards?: {
+    title: string
+    text: string
+    image: string
+  }[]
   reverse?: boolean
 }
 
@@ -24,7 +35,7 @@ const markers: Marker[] = [
     label: 'Gunung Tumpang Pitu',
     position: 'top-[23%] left-[29%] max-lg:top-[30%] max-lg:left-[12%]',
     title: 'Aktivitas pertambangan emas',
-    text: 'Aktivitas pertambangan emas yang dilakukan oleh PT BSI berpotensi menimbulkan perubahan bentang alam di kawasan Banyuwangi. Proses eksplorasi dan eksploitasi tambang dapat menyebabkan degradasi lingkungan berupa berkurangnya tutupan vegetasi, erosi tanah, serta perubahan struktur kawasan perbukitan. Selain itu, penggunaan bahan kimia dalam proses pengolahan mineral berisiko mencemari tanah dan sumber air apabila tidak dikelola secara optimal. Intensitas aktivitas alat berat juga berpotensi meningkatkan polusi udara dan kebisingan di sekitar area pertambangan. Permasalahan tersebut memunculkan urgensi akan pengelolaan tambang yang berkelanjutan dan berbasis prinsip ramah lingkungan.',
+    text: 'PT BSI merupakan perusahaan pertambangan emas yang berlokasi di Dusun Pancer, Sumberagung, Kec. Pesanggaran, Kabupaten Banyuwangi, Jawa Timur 68488.\n\nAktivitas pertambangan emas di wilayah tersebut berpotensi menimbulkan perubahan bentang alam di kawasan Banyuwangi. Proses eksplorasi dan eksploitasi tambang dapat menyebabkan degradasi lingkungan berupa berkurangnya tutupan vegetasi, erosi tanah, serta perubahan struktur kawasan perbukitan. Selain itu, penggunaan bahan kimia dalam proses pengolahan mineral berisiko mencemari tanah dan sumber air apabila tidak dikelola secara optimal. Intensitas aktivitas alat berat juga berpotensi meningkatkan polusi udara dan kebisingan di sekitar area pertambangan. Permasalahan tersebut memunculkan urgensi akan pengelolaan tambang yang berkelanjutan dan berbasis prinsip ramah lingkungan.',
   },
   {
     id: 'warga',
@@ -47,34 +58,71 @@ const modules: Module[] = [
     title: 'Kawasan Penting yang Perlu Dijaga',
     text: 'Mengenal wilayah pesisir Banyuwangi yang harus dilindungi, mulai dari pantai, laut, terumbu karang, sumber air bersih, hingga ruang hidup masyarakat.',
     detail:
-      `Wilayah sekitar pesisir Banyuwangi memiliki banyak kawasan penting yang harus dilindungi karena berfungsi menjaga keseimbangan lingkungan dan kehidupan masyarakat.
+      `Pulau Merah merupakan pantai yang berdekatan langsung dengan lokasi pertambangan. Kawasan ini perlu dilindungi karena menjadi ikon wisata Banyuwangi sekaligus wilayah pesisir yang rentan terhadap pencemaran laut akibat aktivitas pertambangan.
 
-Pantai dan laut menjadi habitat berbagai organisme laut sekaligus pelindung alami dari abrasi dan gelombang besar.
+Pantai Pancer menjadi tempat mata pencaharian masyarakat Pesanggaran untuk berlaut. Jika kualitas air laut menurun akibat limbah tambang, maka hasil laut dan kehidupan warga sekitar juga akan terdampak.
 
-Terumbu karang merupakan rumah bagi banyak biota laut dan membantu menjaga keseimbangan ekosistem laut.
-
-Kualitas air tanah dan sungai perlu dijaga agar tidak tercemar limbah yang berbahaya bagi kesehatan manusia.
-
-Lingkungan yang sehat mendukung aktivitas masyarakat seperti nelayan, pertanian, dan pariwisata.
-
-Pesan edukatif: Menjaga lingkungan berarti menjaga sumber kehidupan.`,
-    image: 'https://mmc.tirto.id/image/otf/1024x535/2019/04/04/trumbu-karang-istockphoto-.jpg',
+Gunung Tumpang Pitu perlu dijaga karena berfungsi sebagai kawasan hijau dan daerah resapan air. Kerusakan gunung akibat aktivitas tambang dapat memicu longsor, berkurangnya sumber air, dan hilangnya habitat alami di sekitarnya.`,
+    image: 'https://thfvnext.bing.com/th/id/OIP.fpS2DUJv2kFnHPnREVCA6wHaEK?w=329&h=184&c=7&r=0&o=7&cb=thfvnextfalcon&dpr=1.3&pid=1.7&rm=3',
+    detailCards: [
+      {
+        title: 'Pulau Merah',
+        text: 'Sebuah pantai yang berdekatan langsung dengan lokasi pertambangan, menjadi tempat yang perlu dilindungi karena menjadi ikon wisata Banyuwangi sekaligus kawasan pesisir yang rentan terhadap pencemaran laut akibat aktivitas pertambangan. Kerusakan lingkungan di sekitar wilayah ini dapat mengurangi keindahan alam dan mengancam ekosistem pantai.',
+        image: 'https://thfvnext.bing.com/th/id/OIP.fpS2DUJv2kFnHPnREVCA6wHaEK?w=329&h=184&c=7&r=0&o=7&cb=thfvnextfalcon&dpr=1.3&pid=1.7&rm=3',
+      },
+      {
+        title: 'Pantai Pancer',
+        text: 'Menjadi tempat mata pencaharian masyarakat Pesanggaran untuk berlaut juga perlu diperhatikan. Jika kualitas air laut menurun akibat limbah tambang, maka hasil laut dan kehidupan warga sekitar juga akan terdampak.',
+        image: 'https://jadwaltravel.com/wp-content/uploads/2019/12/Tiket-Masuk-Pantai-Pancer-door.jpg',
+      },
+      {
+        title: 'Gunung Tumpang Pitu',
+        text: 'Tempat yang perlu dijaga karena berfungsi sebagai kawasan hijau dan daerah resapan air. Kerusakan gunung akibat aktivitas tambang dapat memicu longsor, berkurangnya sumber air, dan hilangnya habitat alami di sekitarnya.',
+        image: 'https://www.javanesiatours.com/wp-content/uploads/2025/12/4-4-1024x576.jpg',
+      },
+    ],
   },
   {
     title: 'Belajar Fakta Ilmiah tentang Pertambangan dan Lingkungan',
-    text: 'Mempelajari logam berat, dampaknya terhadap kualitas air dan ekosistem, serta cara membedakan fakta ilmiah dari anggapan umum.',
+    text: 'Aktivitas pertambangan emas di kawasan Gunung Tumpang Pitu menghasilkan material sisa tambang yang mengandung berbagai logam berat, seperti:',
     detail:
-      `Apa itu logam berat? Logam berat adalah unsur logam yang memiliki massa jenis tinggi dan dapat berbahaya apabila jumlahnya berlebihan di lingkungan. Contohnya merkuri (Hg), timbal (Pb), dan arsenik (As).
-
-Logam berat sulit terurai secara alami sehingga dapat menumpuk pada tubuh makhluk hidup.
-
-Dampak logam berat dapat menyebabkan penurunan kualitas air, kerusakan habitat laut, gangguan kesehatan manusia dan hewan, serta terganggunya rantai makanan laut.
-
-Narasi grafik: Perbandingan kualitas air dapat menampilkan tingkat kekeruhan air, kandungan logam berat, pH air, serta jumlah biota laut sebelum dan sesudah aktivitas tambang.
-
-Pernyataan interaktif: Tambang selalu merusak lingkungan. Penjelasan: Tidak semua aktivitas pertambangan selalu merusak lingkungan. Dampak lingkungan sangat dipengaruhi oleh cara pengelolaan tambang, pengolahan limbah, penggunaan teknologi ramah lingkungan, serta pengawasan yang dilakukan.
-
-Pernyataan interaktif: Air yang terlihat jernih pasti aman. Penjelasan: Air yang terlihat bersih belum tentu bebas dari zat berbahaya seperti logam berat. Oleh karena itu diperlukan pengujian laboratorium untuk memastikan kualitas air.`,
+      `Merkuri (Hg)→ digunakan atau muncul dalam proses pemisahan emas. Merkuri bersifat toksik dan dapat mencemari air laut serta rantai makanan.
+* Arsen (As)→ terkandung alami pada batuan tambang emas. Jika terpapar dalam jumlah tinggi dapat menurunkan kualitas air dan berbahaya bagi kesehatan.
+* Kadmium (Cd)→ dapat berasal dari limbah batuan tambang dan berpotensi merusak kesuburan tanah.
+* Timbal (Pb)→ logam berat yang dapat mencemari sedimen dan mengganggu ekosistem perairan.
+* *Sianida (CN)* → bahan kimia yang umum digunakan dalam proses ekstraksi emas untuk memisahkan emas dari batuan mineral.`,
+    scienceFacts: [
+      {
+        symbol: 'Hg',
+        title: 'Merkuri',
+        category: 'Logam berat toksik',
+        text: 'Digunakan atau muncul dalam proses pemisahan emas. Merkuri bersifat toksik dan dapat mencemari air laut serta masuk ke rantai makanan.',
+      },
+      {
+        symbol: 'As',
+        title: 'Arsen',
+        category: 'Unsur alami batuan',
+        text: 'Terkandung alami pada batuan tambang emas. Jika terpapar dalam jumlah tinggi, arsen dapat menurunkan kualitas air dan berbahaya bagi kesehatan.',
+      },
+      {
+        symbol: 'Cd',
+        title: 'Kadmium',
+        category: 'Kontaminan limbah batuan',
+        text: 'Dapat berasal dari limbah batuan tambang dan berpotensi merusak kesuburan tanah jika tidak dikelola dengan baik.',
+      },
+      {
+        symbol: 'Pb',
+        title: 'Timbal',
+        category: 'Pencemar sedimen',
+        text: 'Logam berat yang dapat mencemari sedimen dan mengganggu ekosistem perairan, terutama organisme yang hidup di dasar perairan.',
+      },
+      {
+        symbol: 'CN',
+        title: 'Sianida',
+        category: 'Bahan kimia ekstraksi',
+        text: 'Bahan kimia yang umum digunakan dalam proses ekstraksi emas untuk memisahkan emas dari batuan mineral.',
+      },
+    ],
     image: 'https://mmc.tirto.id/image/2024/10/26/proyek-tambang-emas-tujuh-bukit--2_ratio-16x9.jpg',
     reverse: true,
   },
@@ -344,7 +392,7 @@ function App() {
             Eksplorasi Mendalam
           </h2>
           <p className="mx-auto mt-5 max-w-2xl font-['Source_Serif_4'] text-lg leading-relaxed text-[#e1e3e4]/72">
-            Materi dibuat ringkas, visual, dan tetap nyaman dibaca dari awal sampai detailnya.
+            Pertambahan emas dan kelestarian lingkungan Banyuwangi.
           </p>
         </motion.div>
 
@@ -458,20 +506,76 @@ function App() {
                     {selectedModule.text}
                   </p>
                   <div className="grid gap-3">
-                    {selectedModule.detail.split('\n\n').map((paragraph, index) => (
-                      <motion.p
-                        className="relative m-0 rounded-lg border border-white/10 bg-white/[0.055] p-4 pl-12 font-['Source_Serif_4'] text-[1.03rem] leading-relaxed text-[#f2d7bd] shadow-[0_18px_48px_rgba(0,0,0,0.16)]"
-                        initial={{ opacity: 0, x: 24 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: 0.08 + index * 0.045, duration: 0.38, ease: 'easeOut' }}
-                        key={paragraph}
-                      >
-                        <span className="absolute left-4 top-4 grid size-6 place-items-center rounded-full bg-[#e8be60] font-['Space_Grotesk'] text-[0.65rem] font-black text-[#082b4d]">
-                          {index + 1}
-                        </span>
-                        {paragraph}
-                      </motion.p>
-                    ))}
+                    {selectedModule.scienceFacts
+                      ? (
+                          <div className="grid gap-3 sm:grid-cols-2">
+                            {selectedModule.scienceFacts.map((fact, index) => (
+                              <motion.article
+                                className={`relative overflow-hidden rounded-lg border border-white/10 bg-white/[0.055] p-4 shadow-[0_18px_48px_rgba(0,0,0,0.16)] ${
+                                  fact.symbol === 'CN' ? 'sm:col-span-2' : ''
+                                }`}
+                                initial={{ opacity: 0, y: 18 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                transition={{ delay: 0.08 + index * 0.045, duration: 0.38, ease: 'easeOut' }}
+                                key={fact.symbol}
+                              >
+                                <div className="mb-4 flex items-center gap-3">
+                                  <span className="grid size-12 shrink-0 place-items-center rounded-lg border border-[#e8be60]/30 bg-[#e8be60] font-['Space_Grotesk'] text-base font-black text-[#082b4d] shadow-[0_0_26px_rgba(232,190,96,0.22)]">
+                                    {fact.symbol}
+                                  </span>
+                                  <div>
+                                    <h3 className="font-['Space_Grotesk'] text-base font-bold text-white">
+                                      {fact.title}
+                                    </h3>
+                                    <p className="m-0 font-['Space_Grotesk'] text-[0.65rem] font-bold uppercase tracking-[0.08em] text-[#39c6a8]">
+                                      {fact.category}
+                                    </p>
+                                  </div>
+                                </div>
+                                <p className="m-0 font-['Source_Serif_4'] text-[1.01rem] leading-relaxed text-[#f2d7bd]">
+                                  {fact.text}
+                                </p>
+                              </motion.article>
+                            ))}
+                          </div>
+                        )
+                      : selectedModule.detailCards
+                      ? selectedModule.detailCards.map((card, index) => (
+                          <motion.article
+                            className="overflow-hidden rounded-lg border border-white/10 bg-white/[0.055] shadow-[0_18px_48px_rgba(0,0,0,0.16)]"
+                            initial={{ opacity: 0, x: 24 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{ delay: 0.08 + index * 0.045, duration: 0.38, ease: 'easeOut' }}
+                            key={card.title}
+                          >
+                            <img className="h-40 w-full object-cover" src={card.image} alt={card.title} />
+                            <div className="relative p-4 pl-12">
+                              <span className="absolute left-4 top-4 grid size-6 place-items-center rounded-full bg-[#e8be60] font-['Space_Grotesk'] text-[0.65rem] font-black text-[#082b4d]">
+                                {index + 1}
+                              </span>
+                              <h3 className="mb-2 font-['Space_Grotesk'] text-base font-bold text-white">
+                                {card.title}
+                              </h3>
+                              <p className="m-0 font-['Source_Serif_4'] text-[1.03rem] leading-relaxed text-[#f2d7bd]">
+                                {card.text}
+                              </p>
+                            </div>
+                          </motion.article>
+                        ))
+                      : selectedModule.detail.split('\n\n').map((paragraph, index) => (
+                          <motion.p
+                            className="relative m-0 rounded-lg border border-white/10 bg-white/[0.055] p-4 pl-12 font-['Source_Serif_4'] text-[1.03rem] leading-relaxed text-[#f2d7bd] shadow-[0_18px_48px_rgba(0,0,0,0.16)]"
+                            initial={{ opacity: 0, x: 24 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{ delay: 0.08 + index * 0.045, duration: 0.38, ease: 'easeOut' }}
+                            key={paragraph}
+                          >
+                            <span className="absolute left-4 top-4 grid size-6 place-items-center rounded-full bg-[#e8be60] font-['Space_Grotesk'] text-[0.65rem] font-black text-[#082b4d]">
+                              {index + 1}
+                            </span>
+                            {paragraph}
+                          </motion.p>
+                        ))}
                   </div>
                 </div>
               </div>
@@ -577,12 +681,6 @@ function App() {
 }
 
 export default App
-
-
-
-
-
-
 
 
 
