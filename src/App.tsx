@@ -58,7 +58,7 @@ const markers: Marker[] = [
 const modules: Module[] = [
   {
     title: 'Kawasan Penting yang Perlu Dijaga',
-    text: 'Mengenal wilayah pesisir Banyuwangi yang harus dilindungi, mulai dari pantai, laut, terumbu karang, sumber air bersih, hingga ruang hidup masyarakat.',
+    text: 'Aktivitas pertambangan emas di PT BSI membuat beberapa wilayah seperti Pulau Merah, Pantai Pancer, dan Gunung Tumpang Pitu perlu dilindungi dan diperhatikan. Kawasan tersebut memiliki peran penting bagi ekosistem, pariwisata, serta kehidupan masyarakat pesisir sehingga kelestariannya harus tetap dijaga dari dampak aktivitas pertambangan.',
     detail:
       `Pulau Merah merupakan pantai yang berdekatan langsung dengan lokasi pertambangan. Kawasan ini perlu dilindungi karena menjadi ikon wisata Banyuwangi sekaligus wilayah pesisir yang rentan terhadap pencemaran laut akibat aktivitas pertambangan.
 
@@ -141,7 +141,7 @@ Belajar akan lebih menyenangkan jika dilakukan secara interaktif dan kreatif.`,
   },
   {
     title: 'Mari Menjadi Generasi Peduli Lingkungan',
-    text: 'Mengajak peserta didik melakukan aksi sederhana untuk menjaga kebersihan, menghemat air, merawat pantai, dan mengedukasi masyarakat.',
+    text: 'Alam Banyuwangi adalah warisan berharga yang harus dijaga bersama. Melalui kepedulian terhadap lingkungan, kita dapat membantu melindungi pantai, laut, dan kawasan hijau agar tetap lestari bagi generasi sekarang dan masa depan.',
     detail:
       `Lingkungan yang bersih dan sehat adalah tanggung jawab bersama. Aktivitas pertambangan dapat berjalan berdampingan dengan kelestarian lingkungan apabila disertai kepedulian, pengawasan, dan pengelolaan yang baik.
 
