@@ -8,6 +8,7 @@ type Marker = {
   position: string
   title: string
   text: string
+  image?: string
 }
 
 type Module = {
@@ -36,6 +37,7 @@ const markers: Marker[] = [
     position: 'top-[23%] left-[29%] max-lg:top-[30%] max-lg:left-[12%]',
     title: 'Aktivitas pertambangan emas',
     text: 'PT BSI merupakan perusahaan pertambangan emas yang berlokasi di Dusun Pancer, Sumberagung, Kec. Pesanggaran, Kabupaten Banyuwangi, Jawa Timur 68488.\n\nAktivitas pertambangan emas di wilayah tersebut berpotensi menimbulkan perubahan bentang alam di kawasan Banyuwangi. Proses eksplorasi dan eksploitasi tambang dapat menyebabkan degradasi lingkungan berupa berkurangnya tutupan vegetasi, erosi tanah, serta perubahan struktur kawasan perbukitan. Selain itu, penggunaan bahan kimia dalam proses pengolahan mineral berisiko mencemari tanah dan sumber air apabila tidak dikelola secara optimal. Intensitas aktivitas alat berat juga berpotensi meningkatkan polusi udara dan kebisingan di sekitar area pertambangan. Permasalahan tersebut memunculkan urgensi akan pengelolaan tambang yang berkelanjutan dan berbasis prinsip ramah lingkungan.',
+    image: '/lokasi-bsi-map.png',
   },
   {
     id: 'warga',
@@ -333,9 +335,20 @@ function App() {
                 </div>
                 <div className="max-h-[58svh] overflow-y-auto p-6 pt-5 [scrollbar-color:#e8be60_rgba(14,49,90,0.85)] [scrollbar-width:thin] [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-[#0e315a]/80 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#e8be60]">
                   <h2 className="mb-3 text-2xl font-bold text-white">{activeMarker.title}</h2>
-                  <p className="m-0 font-['Source_Serif_4'] text-lg leading-relaxed text-[#e1e3e4]/85">
-                    {activeMarker.text}
-                  </p>
+                  {activeMarker.image && (
+                    <img
+                      className="mb-4 aspect-[713/266] w-full rounded-lg border border-[#e8be60]/20 object-cover shadow-[0_18px_46px_rgba(0,0,0,0.24)]"
+                      src={activeMarker.image}
+                      alt={`Lokasi ${activeMarker.title}`}
+                    />
+                  )}
+                  <div className="grid gap-3 font-['Source_Serif_4'] text-lg leading-relaxed text-[#e1e3e4]/85">
+                    {activeMarker.text.split('\n\n').map((paragraph) => (
+                      <p className="m-0" key={paragraph}>
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
                 </div>
               </motion.aside>
             </motion.div>
@@ -681,7 +694,6 @@ function App() {
 }
 
 export default App
-
 
 
 

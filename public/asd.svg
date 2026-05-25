@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 713 266" role="img" aria-labelledby="title desc">
+  <title id="title">Lokasi PT Bumi Suksesindo Copper and Gold</title>
+  <desc id="desc">Ilustrasi peta lokasi PT Bumi Suksesindo Copper and Gold di sekitar Pulau Merah dan Pantai Pancer.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#b6ddf5"/>
+      <stop offset="1" stop-color="#81c4ed"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9f2de"/>
+      <stop offset="1" stop-color="#a8dfb9"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1b2733" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="713" height="266" fill="#f5f2ea"/>
+  <path d="M0 120c43-10 74-21 117-11 41 10 72 10 111-12 52-29 84-28 126-15 52 16 81 5 134-11 66-19 103-3 153 18 30 13 49 20 72 20v157H0Z" fill="url(#sea)"/>
+  <path d="M0 0h713v108c-34-2-56-13-87-27-52-23-101-39-163-17-57 20-91 29-146 8-44-17-75-21-129 13-37 23-77 18-118 8-27-7-48-3-70 5Z" fill="url(#land)"/>
+  <path d="M0 88c42-21 80-19 118-8 35 10 66 10 100-12 45-30 82-31 127-11 44 19 78 11 130-8 59-22 107-5 154 17 28 13 52 24 84 26v50c-36-1-62-14-93-29-43-20-82-32-131-16-59 19-100 30-158 9-39-15-65-14-108 13-39 24-78 26-123 14-35-10-66-4-100 13Z" fill="#bfe8c9" opacity=".82"/>
+  <path d="M0 144c35-18 73-22 115-14 46 8 77-5 115-28 41-25 72-23 113-11 51 15 87 8 143-10 52-17 91-8 137 11 31 13 58 23 90 24v150H0Z" fill="#9ed6ad" opacity=".7"/>
+  <path d="M0 154c30-10 61-13 98-5 45 10 82 6 124-19 42-24 73-25 116-12 50 15 88 10 143-9 48-16 91-9 139 11 35 14 62 22 93 21" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+  <path d="M0 154c30-10 61-13 98-5 45 10 82 6 124-19 42-24 73-25 116-12 50 15 88 10 143-9 48-16 91-9 139 11 35 14 62 22 93 21" fill="none" stroke="#d8d4c4" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <g opacity=".22" stroke="#4d8a63" stroke-width="1">
+    <path d="M39 22c28 26 54 34 87 42"/>
+    <path d="M160 2c14 37 38 59 75 68"/>
+    <path d="M331 3c-10 38-1 67 32 92"/>
+    <path d="M511 0c-5 35 5 61 33 84"/>
+    <path d="M642 0c-12 26-10 52 8 78"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M356 55c-19 0-34 15-34 34 0 24 34 62 34 62s34-38 34-62c0-19-15-34-34-34Z" fill="#e51d2a"/>
+    <circle cx="356" cy="88" r="12" fill="#fff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" filter="url(#shadow)">
+    <text x="356" y="142" font-size="22" fill="#1d2730">PT Bumi Suksesindo</text>
+    <text x="356" y="168" font-size="22" fill="#1d2730">Copper and Gold</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#288fc0">
+    <text x="88" y="143" font-size="19">Red Island Beach</text>
+    <text x="250" y="205" font-size="18">Pulau Merah</text>
+    <text x="244" y="175" font-size="16">Pantai pulau merah</text>
+    <text x="509" y="92" font-size="18" fill="#5975d9">Toko Manunggal Jaya</text>
+  </g>
+  <g>
+    <circle cx="132" cy="130" r="13" fill="#259cc0"/>
+    <path d="M126 132h12m-9 5 9-14 4 8 5-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="225" cy="180" r="12" fill="#259cc0"/>
+    <path d="M218 180h14m-11 5 2-9 5 9 2-9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="417" cy="91" r="13" fill="#7491f0"/>
+    <path d="M413 100V86m8 14V86m-11 4h14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
